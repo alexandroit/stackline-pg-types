@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/pg-types/)** | **[npm](https://www.npmjs.com/package/@stackline/pg-types)** | **[Issues](https://github.com/alexandroit/stackline-pg-types/issues)** | **[Repository](https://github.com/alexandroit/stackline-pg-types)**
 
-**Current package version:** `1.0.3`
+**Current package version:** `1.0.4`
 
 ---
 
@@ -24,7 +24,7 @@ the compatibility leaf used by `@stackline/pg`.
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/pg-types@1.0.3` |
+| Package | `@stackline/pg-types@1.0.4` |
 | Node.js runtime | `>=4` |
 | CommonJS / primary entry | `./index.js` |
 | ES module entry | `./index.mjs` |
